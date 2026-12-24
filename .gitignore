@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ChromaDB
+chroma_db/
+
+# Logs and generated reports
+*.log
+reports/
+
+# IDE
+.vscode/

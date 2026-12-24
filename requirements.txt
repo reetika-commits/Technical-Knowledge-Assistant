@@ -1,0 +1,9 @@
+langchain-core
+langchain-ollama
+langchain-chroma
+chromadb
+pymupdf
+rank-bm25
+numpy
+python-dotenv
+pytest
